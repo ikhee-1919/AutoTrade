@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Generated outputs
+backtest_cache/
+backtest_reports/
+reports/
